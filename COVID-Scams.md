@@ -2,7 +2,9 @@ What is it?
 *  Unfortunately cybercriminals will utilize current events as a means to fuel their malicious intent. This is true aswell for the ongoing COVID-19 global pandemic. In fact the Federal Trade Commission reported that individuals reported losing $13.44 million dollars to COVID-19 related scams. Some of these scams are:
 
 > Malicious Websites which attempt to display or share COVID-19 related information that will actually install malicious programs onto an individuals computer in order to steal personal information.
+
 > Fake Charities that claim to be seeking donations for fraudulent or often times non-existent charitable organizations.
+
 > Fraudulent COVID-19 tests or cures that are being sold to consumers when in reality the kits are often unreliable or a re-label of products which are not indented for COVID-19 prevention/treatment.
 
 What can I do to stop it from affecting me?
