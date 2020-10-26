@@ -12,4 +12,5 @@ What can I do to stop it from affecting me?
 * If you want to help reduce malicious activity related to COVID-19, both The Department of Justice and the Food and Drug Administration have created places were individuals can report these scams. 
 
 > Department of Justice reporting link: https://www.justice.gov/coronavirus
+
 > Email the FDA at  FDA-COVID-19-Fraudulent-Products@fda.hhs.gov
