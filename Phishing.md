@@ -21,4 +21,13 @@ If you have never used Amazon, or don’t have an account under the email then i
 ![phishing2](https://user-images.githubusercontent.com/54916029/97206428-1aa95800-178f-11eb-91bc-ebe9ea17cddf.jpg)
 
 Phishing emails don't always look the same. Some are more real-looking than others. The second screenshot here is a much more legitimate-looking phishing email than the first but is still not real. This time around the sender's name is set as "Amazon Prime" which makes it seem more real but upon looking at the sender's email it doesn't end in @amazon.com. Another giveaway here is the highlighted text in the top left where it says "o4bzvzoafya2aarf Software". Something like this would never be found in an actual email from Amazon. Again just like the last one they are looking to take the victim's payment information and are using a date to make it seem urgent.
+
+
+
+
+
+
+
+
+
 What can I do to stop it from affecting me?
