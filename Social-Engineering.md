@@ -24,3 +24,10 @@ Online info is much more scary than the above because there is almost no chance 
 * Don't post pictures all the time, especially of children. ALso, don't post photos that are a certain amount apart (like the 10 years challenge)
 * Don't use those third party websites that take your photo and/or information to give you an out come (like what would I look like in 30 years?)
 * Don't do those posts about your favorite things, family, etc that are copy/paste from others posts. These can be a gold mine of info for an attacker.
+
+## Sources:
+https://www.csoonline.com/article/2124681/what-is-social-engineering.html 
+https://cybersecurity-magazine.com/an-introduction-to-open-source-intelligence-osint/ 
+https://digitalguardian.com/blog/social-engineering-attacks-common-techniques-how-prevent-attack 
+https://www.social-engineer.org/framework/general-discussion/real-world-examples/con-men/ 
+https://en.wikipedia.org/wiki/Kevin_Mitnick  
