@@ -22,15 +22,10 @@ If you have never used Amazon, or don’t have an account under the email then i
 
 Phishing emails don't always look the same. Some are more real-looking than others. The second screenshot here is a much more legitimate-looking phishing email than the first but is still not real. In this screenshot, the sender's name is set as "Amazon Prime" which makes it seem more real but upon looking at the sender's email it doesn't end in @amazon.com. Another giveaway here is the highlighted text in the top left where it says "o4bzvzoafya2aarf Software". Something like this would never be found in an actual email from Amazon. Again just like the last one they are looking to take the victim's payment information and are using a date to make it seem urgent.
 
+Looking for clues like the ones listed above can often give away a phishing email. If you do come across an email that seems legit and contains almost no red flags but you are still unsure about, then contacting the sending company is never a bad idea. For example, if you received an email from "amazon" about a billing problem and the email looks real but you are uncomfortable clicking any links, then contacting Amazon directly is a good idea. By contacting customer support you can verify if the issue in the email is in fact real or fake ensuring that your information is not stolen.
 
+## What can I do to stop it from affecting me?
 
-
-
-
-
-
-
-What can I do to stop it from affecting me?
 
 ## Sources
 www.phishing.org \
