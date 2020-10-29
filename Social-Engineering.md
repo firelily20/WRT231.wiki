@@ -1,8 +1,8 @@
-## What is Social Engineering (SE)?
+## What is Social Engineering?
 Social Engineering is the art of exploiting human psychology, rather than technical hacking techniques, to gain access to buildings, systems, or data. 
 
 ### History
-SE has been around as long as humans have been around, it has just gone by different names. Con artists, snake oil salesmen, scammers, and social engineers all use the same ideas and tactics to get information from people and/or sell people things for a profit. The term social engineering was popularized by Kevin Mitnick in the 1990s, especially after he was arrested for hacking. He hacked using information he received from people and used that against networks and companies. He started hacking at a young age and by the time of his arrest in 1995, he had hacked over a dozen networks and had stole proprietary information from several companies. 
+Social Engineering has been around as long as humans have been around, it has just gone by different names. Con artists, snake oil salesmen, scammers, and social engineers all use the same ideas and tactics to get information from people and/or sell people things for a profit. The term social engineering was popularized by Kevin Mitnick in the 1990s, especially after he was arrested for hacking. He hacked using information he received from people and used that against networks and companies. He started hacking at a young age and by the time of his arrest in 1995, he had hacked over a dozen networks and had stole proprietary information from several companies. 
 
 ### How is it done?
 There are two ways: getting info directly from the victim and using online info to attack the victim.
