@@ -13,3 +13,5 @@ However there are a large majority of robocall schemes which are utilized for ma
 # What can I do to stop it from affecting me?
 
 If you receive a robocall it is recommended that you immediately hang up and report the call directly to the FTC at donotcall.gov. They will ask you to report the number on the caller ID alongside any phone numbers the robocall mentions to call back. While caller ID's are often spoofed the FTC can still analyze consumer complaint data in order to identify where the illegal callers are based. Alongside this you can utilize call blocking to effectively combat robocalls. These call blocking apps will often silence calls from unknown numbers sources and send them straight to voicemail. Cellphone companies will often offer additional call blocking services, so get in contact with your provider to see what they can do to help you. 
+
+![](https://www.consumer.ftc.gov/sites/www.consumer.ftc.gov/files/how_to_stop_unwanted_calls_-01-01.png)
