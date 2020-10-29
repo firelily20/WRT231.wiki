@@ -31,3 +31,7 @@ Phishing emails don't always look the same. Some are more real-looking than othe
 
 
 What can I do to stop it from affecting me?
+
+## Sources
+www.phishing.org
+www.consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
