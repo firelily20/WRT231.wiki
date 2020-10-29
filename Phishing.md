@@ -4,7 +4,7 @@ According to phishing.org, “Phishing is a cybercrime in which a target or targ
 
 ## How to identify phishing.
 
-Phishing often comes in the form of emails, text messages and even phone calls. The messages are often structured to look like they are from a company or agency. These emails or texts could be faked to look like they are from a social media site, a credit card company, a bank, an online store, a government agency, and many more.
+Phishing often comes in the form of emails, text messages, and even [phone calls](https://github.com/firelily20/WRT231/wiki/Robocalls). The messages are often structured to look like they are from a company or agency. These emails or texts could be faked to look like they are from a social media site, a credit card company, a bank, an online store, a government agency, and many more.
 
 The email or text message will often contain some information to trick you into thinking it’s real. This could be something like a suspicious login attempt, a payment information issue, a fake invoice, and many more. Oftentimes these scammers want you to click on a link to login, or input some personal information that they can use for their benefit. These scammers are often out to get your login credentials, banking or credit card information, or social security number.
 
@@ -25,8 +25,9 @@ Phishing emails don't always look the same. Some are more real-looking than othe
 Looking for clues like the ones listed above can often give away a phishing email. If you do come across an email that seems legit and contains almost no red flags but you are still unsure about, then contacting the sending company is never a bad idea. For example, if you received an email from "amazon" about a billing problem and the email looks real but you are uncomfortable clicking any links, then contacting Amazon directly is a good idea. By contacting customer support you can verify if the issue in the email is in fact real or fake ensuring that your information is not stolen.
 
 ## What can I do to stop it from affecting me?
-First, think before you click. Think about if you have an account or any interaction with the sender of the email. If not, then the email is likely not real. 
+First, think before you click. Think about if you have an account or any interaction with the sender of the email. If not, then the email is likely not real. Another thing you can do to avoid phishing emails is to install anti-phishing browser extensions. These are very useful, easy to install, and free. Some popular ones include Phishdetector, Netcraft, Cloudphish, and kryptonite. These extensions check the sites you are on against known phishing sites to keep you safe. Another good habit is keeping your web browser up to date. Out of date browsers could have dangerous vulnerabilities that could be exploited. Updating your browser is a quick and simple task that can help you stay safe on the internet. Finally, don't give out your personal information on any untrustworthy websites. The best way to keep yourself safe is by using trustworthy websites and keeping personal information off of illegitimate sites. To learn more, check out some of the sources below.
 
 ## Sources
 www.phishing.org \
+www.phishprotection.com \
 www.consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
