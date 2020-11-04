@@ -21,3 +21,7 @@ But to protect yourself, here is what you can do:
 * Secure your home network (if you have never logged into your router to change the password, now is a great time) (One could also put the IoT devices on a completely separate network or subnet)
 * Double check the settings of every IoT device and make sure it is only doing what it is supposed to be (Some devices record data to better help the user, but does the smart refrigerator need to know about any midnight snacking?)
 * If you are doing secret business from home (like government work), make sure you are not near IoT devices that listen (If you can't move away, you could unplug it for the time that you are working)
+
+## Sources
+https://www.trendmicro.com/vinfo/us/security/news/internet-of-things/smart-yet-flawed-iot-device-vulnerabilities-explained \
+https://www.imperva.com/learn/application-security/iot-internet-of-things-security/
