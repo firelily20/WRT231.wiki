@@ -1,4 +1,4 @@
-# What is it?
+## What is it?
 
   Unfortunately cybercriminals will utilize current events as a means to fuel their malicious intent. This is true aswell for the ongoing COVID-19 global pandemic. In fact the Federal Trade Commission reported that individuals reported losing $13.44 million dollars to COVID-19 related scams. Some of these scams are:
 
@@ -8,7 +8,7 @@
 
 *  Fraudulent COVID-19 tests or cures that are being sold to consumers when in reality the kits are often unreliable or a re-label of products which are not indented for COVID-19 prevention/treatment.
 
-# What can I do to stop it from affecting me?
+## What can I do to stop it from affecting me?
 
 * In order to not become a victim of COVID-19 related cybercrime it is recommended that individuals exercise caution when dealing with any emails that have a COVID-19 subject line, attachments or hyperlinks. Alongside this malicious actors have been known to utilize social media platforms as a means to conduct these scams aswell. Only interact with reputable sources such as government websites for accurate information regarding the ongoing pandemic. Most importantly do not give out any of your sensitive personal information which can include, social security number, personal banking information, etc. 
 
