@@ -6,9 +6,7 @@ This wiki is dedicated towards promoting cybersecurity awareness as everyone is 
 
 Cybersecurity awareness is incredibly important especially in the information age where sensitive information is constantly being transmitted. Malicious actors rely on 'cyber-illiterate' individuals to make their profits, therefore the main way to combat this is through education. The 2014 Cyber Security Intelligence Index an estimated 95% of all cyber-security incidents involved human error. These incidents could be simply avoided if individuals took the time to become 'cyber-literate', which is the goal of this wiki.
 
-Definitions:
-
-### Topics: 
+# Topics: 
 [Social Engineering](https://github.com/firelily20/WRT231/wiki/Social-Engineering) \
 [Phishing](https://github.com/firelily20/WRT231/wiki/Phishing) \
 [Robocalls](https://github.com/firelily20/WRT231/wiki/Robocalls) \
