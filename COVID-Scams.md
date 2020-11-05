@@ -17,3 +17,9 @@
 > Department of Justice reporting link: https://www.justice.gov/coronavirus
 
 > Email the FDA at  FDA-COVID-19-Fraudulent-Products@fda.hhs.gov
+
+# Sources
+
+https://us-cert.cisa.gov/ncas/current-activity/2020/03/06/defending-against-covid-19-cyber-scams
+
+https://www.ftc.gov/coronavirus/scams-consumer-advice
