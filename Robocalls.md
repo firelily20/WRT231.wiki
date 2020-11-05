@@ -1,4 +1,4 @@
-# What is it?
+## What is it?
 Robocalls are phone calls which are made using an autodialer in order to deliver a pre-recorded message to an individual. Robocalls are not only reserved for cyber criminals, they have legal applications aswell. Some legal implementation of robocalls are:
 
 *  Debt collection calls in which a business contacts an individual in order to collect a fee or debt
@@ -9,7 +9,7 @@ Robocalls are phone calls which are made using an autodialer in order to deliver
 
 However there are a large majority of robocall schemes which are utilized for malicious intent by cyber criminals. The Federal Trade Commission website on robocalls states that "A robocall trying to sell you something is illegal unless a company has your written permission to call you that way.". Also some robocalls will claim to be government agencies in an attempt to get your personal information. These agencies will never ask for this information since they likely already have it on file. 
 
-# What can I do to stop it from affecting me?
+## What can I do to stop it from affecting me?
 
 If you receive a robocall it is recommended that you immediately hang up and report the call directly to the FTC at donotcall.gov. They will ask you to report the number on the caller ID alongside any phone numbers the robocall mentions to call back. While caller ID's are often spoofed the FTC can still analyze consumer complaint data in order to identify where the illegal callers are based. Alongside this you can utilize call blocking to effectively combat robocalls. These call blocking apps will often silence calls from unknown numbers sources and send them straight to voicemail. Cellphone companies will often offer additional call blocking services, so get in contact with your provider to see what they can do to help you. 
 
