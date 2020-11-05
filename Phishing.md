@@ -32,3 +32,6 @@ First, think before you click. Think about if you have an account or any interac
 www.phishing.org \
 www.phishprotection.com \
 www.consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams
+
+## Author
+* Brian Anderson
