@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/47930747/98280688-beea8600-1f69-11eb-963c-0c39a91c47ce.png)
 ## What is it?
 IoT stands for internet of things. These things are any devices that have access to the internet, specifically devices that are not only computers. They are normally devices that have the word "Smart" in front of them to explain what they are. 
 
