@@ -32,3 +32,6 @@ https://cybersecurity-magazine.com/an-introduction-to-open-source-intelligence-o
 https://digitalguardian.com/blog/social-engineering-attacks-common-techniques-how-prevent-attack \
 https://www.social-engineer.org/framework/general-discussion/real-world-examples/con-men/ \
 https://en.wikipedia.org/wiki/Kevin_Mitnick  
+
+## Author
+* Lily Jackson
