@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/47930747/98281435-c3636e80-1f6a-11eb-909a-080d47e80785.png)
 ## What is it?
 
   Unfortunately cybercriminals will utilize current events as a means to fuel their malicious intent. This is true aswell for the ongoing COVID-19 global pandemic. In fact the Federal Trade Commission reported that individuals reported losing $13.44 million dollars to COVID-19 related scams. Some of these scams are:
