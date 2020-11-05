@@ -1,4 +1,3 @@
-What is it?
 # What is it?
 Robocalls are phone calls which are made using an autodialer in order to deliver a pre-recorded message to an individual. Robocalls are not only reserved for cyber criminals, they have legal applications aswell. Some legal implementation of robocalls are:
 
