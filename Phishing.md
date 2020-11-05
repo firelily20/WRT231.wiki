@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/47930747/98281088-4cc67100-1f6a-11eb-802e-46b84ef56f1b.png)
 ## What is phishing?
 
 According to phishing.org, “Phishing is a cybercrime in which a target or targets are contacted by email, telephone or text message by someone posing as a legitimate institution to lure individuals into providing sensitive data such as personally identifiable information, banking and credit card details, and passwords. The information is then used to access important accounts and can result in identity theft and financial loss.”
