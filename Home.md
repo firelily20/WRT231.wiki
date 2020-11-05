@@ -14,3 +14,8 @@ Cybersecurity awareness is incredibly important especially in the information ag
 [Malware](https://github.com/firelily20/WRT231/wiki/Malware) \
 [COVID Scams](https://github.com/firelily20/WRT231/wiki/COVID-Scams) \
 [IoT Devices](https://github.com/firelily20/WRT231/wiki/IoT-Devices) 
+
+## Authors
+* Lily Jackson
+* Tyler LaRose 
+* Brian Anderson 
