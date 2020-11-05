@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/47930747/98280830-f9ecb980-1f69-11eb-8f07-14271108cf8e.png)
 ## What is Social Engineering?
 Social Engineering is the art of exploiting human psychology, rather than technical hacking techniques, to gain access to buildings, systems, or data. 
 
