@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/47930747/98281669-0887a080-1f6b-11eb-8684-6ec78346a5da.png)
+![image](https://user-images.githubusercontent.com/47930747/98281759-281ec900-1f6b-11eb-8b6a-56d2c6dea1e6.png)
 ## What is it?
 Robocalls are phone calls which are made using an autodialer in order to deliver a pre-recorded message to an individual. Robocalls are not only reserved for cyber criminals, they have legal applications aswell. Some legal implementation of robocalls are:
 
