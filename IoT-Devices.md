@@ -26,3 +26,6 @@ But to protect yourself, here is what you can do:
 ## Sources
 https://www.trendmicro.com/vinfo/us/security/news/internet-of-things/smart-yet-flawed-iot-device-vulnerabilities-explained \
 https://www.imperva.com/learn/application-security/iot-internet-of-things-security/
+
+## Author
+* Lily Jackson
