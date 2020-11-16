@@ -22,7 +22,7 @@ Online info is much more scary than the above because there is almost no chance 
 * Make sure all of your accounts are set to private. This can block people from seeing everything.
 * Disable and/or delete accounts that you no longer use
 * Disable location for all accounts if possible
-* Don't post pictures all the time, especially of children. ALso, don't post photos that are a certain amount apart (like the 10 years challenge)
+* Don't post pictures all the time, especially of children. Also, don't post photos that are a certain amount apart (like the 10 years challenge)
 * Don't use those third party websites that take your photo and/or information to give you an out come (like what would I look like in 30 years?)
 * Don't do those posts about your favorite things, family, etc that are copy/paste from others posts. These can be a gold mine of info for an attacker.
 
